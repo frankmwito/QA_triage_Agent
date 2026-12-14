@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.qatriage/
+demo/
+.pytest_cache/
+results/
+reports/
+triage.html
+triage.md
+bugs/

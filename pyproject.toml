@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qatriage"
+version = "0.1.0"
+description = "Triage agent for red test runs: clusters failures by root cause, classifies them, tracks flakiness, drafts bug reports."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+ai = ["anthropic>=2.0"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+qatriage = "qatriage.cli:main"
+
+[tool.setuptools]
+packages = ["qatriage"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
